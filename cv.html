@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Miguel Octavio Guerrero Salazar</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f1f5f9;
+            color: #334155;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+        .cv-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+            border-top: 6px solid #0f766e;
+        }
+        .cv-header {
+            background-color: #fafaf9;
+            padding: 40px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .cv-header h1 {
+            color: #0f766e;
+            font-size: 26pt;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        .cv-header h2 {
+            color: #475569;
+            font-size: 15pt;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+        .contact-info {
+            font-size: 10pt;
+            color: #64748b;
+        }
+        .contact-item {
+            display: inline-block;
+            margin-right: 20px;
+            margin-bottom: 5px;
+        }
+        .contact-item strong {
+            color: #475569;
+        }
+        .cv-body {
+            padding: 40px;
+        }
+        .cv-section {
+            margin-bottom: 30px;
+        }
+        .cv-section:last-child {
+            margin-bottom: 0;
+        }
+        .section-title {
+            color: #0f766e;
+            font-size: 13pt;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        .profile-text {
+            font-size: 10.5pt;
+            color: #334155;
+            text-align: justify;
+        }
+        .item-block {
+            margin-bottom: 20px;
+        }
+        .item-block:last-child {
+            margin-bottom: 0;
+        }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 3px;
+        }
+        .item-title {
+            font-size: 11.5pt;
+            font-weight: 600;
+            color: #1e293b;
+        }
+        .item-subtitle {
+            font-size: 10.5pt;
+            color: #475569;
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+        .item-meta {
+            color: #64748b;
+            font-size: 9.5pt;
+        }
+        .item-description {
+            font-size: 10.5pt;
+            color: #334155;
+        }
+        .tech-tags {
+            margin-top: 8px;
+        }
+        .tag {
+            display: inline-block;
+            background-color: #f0fdfa;
+            color: #115e59;
+            font-size: 8.5pt;
+            font-weight: 500;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-right: 5px;
+            margin-bottom: 5px;
+            border: 1px solid #ccfbf1;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 25% 75%;
+            gap: 12px;
+            font-size: 10.5pt;
+        }
+        .skills-category {
+            font-weight: 600;
+            color: #475569;
+        }
+        .skills-list {
+            color: #334155;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-container">
+        <div class="cv-header">
+            <h1>Miguel Octavio Guerrero Salazar</h1>
+            <h2>Ingeniería en Software</h2>
+            <div class="contact-info">
+                <div class="contact-item"><strong>Ubicación:</strong> Ciudad Obregón, Sonora, México</div>
+                <div class="contact-item"><strong>Correo:</strong> Guerrerooctavio80@gmail.com</div>
+                <div class="contact-item"><strong>Teléfono:</strong> +52 (644) 131-9667</div>
+                <div class="contact-item"><strong>GitHub:</strong> github.com/Guerrero117</div>
+            </div>
+        </div>
+
+        <div class="cv-body">
+            <div class="cv-section">
+                <div class="section-title">Perfil Profesional</div>
+                <p class="profile-text">
+                    Estudiante avanzado de Ingeniería en Software con experiencia sólida en desarrollo full-stack (.NET/Angular), diseño y despliegue de soluciones de Internet de las Cosas (IoT) mediante microcontroladores y microcomputadoras, y gestión avanzada de bases de datos tanto relacionales como no relacionales. Capacidad probada para conectar hardware con software y coordinar proyectos bajo metodologías ágiles.
+                </p>
+            </div>
+
+            <div class="cv-section">
+                <div class="section-title">Proyectos Destacados</div>
+                
+                <div class="item-block">
+                    <div class="item-header">
+                        <span class="item-title">EcoMonitor — Sistema de Monitoreo Ambiental IoT</span>
+                        <span class="item-meta">2026</span>
+                    </div>
+                    <p class="item-description">
+                        Diseño e implementación de un sistema IoT completo enfocado en la medición y visualización de variables ambientales en tiempo real. Configuración y lectura de sensores físicos acoplados a una microcomputadora central para la ingesta, almacenamiento en la nube y despliegue limpio de métricas de calidad del entorno.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tag">.NET 8 Backend</span>
+                        <span class="tag">Angular Frontend</span>
+                        <span class="tag">MongoDB Atlas</span>
+                        <span class="tag">Raspberry Pi 4 Model B</span>
+                        <span class="tag">Sensores MQ-135, BMP180, DHT11</span>
+                        <span class="tag">Protocolo I2C</span>
+                    </div>
+                </div>
+
+                
+            <div class="cv-section">
+                <div class="section-title">Experiencia Profesional</div>
+                
+                <div class="item-block">
+                    <div class="item-header">
+                        <span class="item-title">SOMOS Multimedia</span>
+                        <span class="item-meta">Mayo 2025 — Agosto 2025</span>
+                    </div>
+                    <div class="item-subtitle">Desarrollador en Estadía Profesional</div>
+                    <p class="item-description">
+                        Colaboración directa en proyectos de software del área organizacional. Responsable principal de la planeación, limpieza y ejecución de un sistema de normalización de bases de datos internas, garantizando la integridad de la información empresarial bajo estrictas políticas de confidencialidad.
+                    </p>
+                </div>
+            </div>
+
+            <div class="cv-section">
+                <div class="section-title">Educación</div>
+                <div class="item-block">
+                    <div class="item-header">
+                        <span class="item-title">Universidad Tecnológica del Sur de Sonora (UTSS)</span>
+                        <span class="item-meta">En Curso</span>
+                    </div>
+                    <div class="item-subtitle">Ingeniería en Software</div>
+                </div>
+            </div>
+
+            <div class="cv-section">
+                <div class="section-title">Habilidades Técnicas</div>
+                <div class="skills-grid">
+                    <div class="skills-category">Desarrollo Web</div>
+                    <div class="skills-list">.NET 8, C#, Angular, Arquitectura Full-Stack</div>
+                    
+                    <div class="skills-category">Bases de Datos</div>
+                    <div class="skills-list"><strong>No Relacionales:</strong> MongoDB, MongoDB Atlas <br> <strong>Relacionales / Cloud:</strong> PostgreSQL, Supabase</div>
+                    
+                    <div class="skills-category">Hardware / IoT</div>
+                    <div class="skills-list">Raspberry Pi 4, Arduino, ESP32, Protocolo I2C, Modelado y control de sensores</div>
+                    
+                    <div class="skills-category">Herramientas</div>
+                    <div class="skills-list">GitHub, Jira, Trello, Metodología SCRUM</div>
+                </div>
+            </div>
+
+            <div class="cv-section">
+                <div class="section-title">Formación Complementaria</div>
+                <div class="item-block">
+                    <p class="item-description">• <strong>Curso:</strong> Desarrollo para Dispositivos Inteligentes (Mayo 2026)</p>
+                    <p class="item-description">• <strong>Asistencia:</strong> 5.º Foro Nacional de Tecnologías de la Información y Sistemas Computacionales (Octubre 2025)</p>
+                    <p class="item-description">• <strong>Taller:</strong> AI Prompt Engineering Workshop (Octubre 2024)</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
